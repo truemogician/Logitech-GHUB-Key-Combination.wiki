@@ -1,1 +1,1 @@
-# Logitech GHUB Key Combination Framework  
+# Welcome to Key Combination Framework for Logitech GHUB  
